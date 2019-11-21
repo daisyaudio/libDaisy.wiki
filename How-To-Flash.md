@@ -1,6 +1,6 @@
-You can upload firmware to the Daisy Seed over USB with a micro USB cable, or over JTAG with an appropriate programmer. Flashing over USB requires pressing the boot and reset buttons on the Daisy, while JTAG requires some additional hardware such as an ST Link programmer. 
+You can upload firmware to the Daisy Seed over USB, or JTAG using an appropriate programmer. Flashing over USB requires pressing the boot and reset buttons on the Daisy, while JTAG requires some additional hardware such as an ST Link programmer. 
 
-If you are flashing very frequently, JTAG is the convenient option. While if you are just flashing new firmware periodically, USB should suffice. 
+If you are flashing very frequently, JTAG is the most convenient option. While if you are just flashing new firmware periodically, USB should suffice. 
 
 ### Programming Over USB
 
