@@ -4,7 +4,7 @@ If you are flashing very frequently, JTAG is the convenient option. While if you
 
 ### USB
 
-## Dependencies
+#### Dependencies
 
 - [dfu-util](http://dfu-util.sourceforge.net/index.html) - Device Firmware Upgrade Utilities. Install via a package manager, or follow links to binaries for Windows, etc.
 
@@ -12,7 +12,7 @@ If you are flashing very frequently, JTAG is the convenient option. While if you
 
 - [Zadig](https://zadig.akeo.ie/) (optional) This will allow you to easily edit the driver used for the Daisy Seed without having to dive through your Operating System's device manager. 
 
-## Instructions
+#### Instructions
 
 - Enter DFU mode by holding both the RESET, and BOOT buttons on the Daisy Seed (Make sure the Daisy is powered during this process). 
 
@@ -24,7 +24,7 @@ If you are flashing very frequently, JTAG is the convenient option. While if you
 
 - Once it says "File downloaded successfully" press the reset button to reboot the device, and your new firmware should be running on the Daisy. 
 
-## Errata
+#### Errata
 
 - "Error sending dfu abort request" will always output, even the flash was successful. You can disregard this. 
 - The second press of reset should not be necessary, and we're working on adding some code that generates a proper reset over USB since dfu-util seems to do it improperly (I believe this has been fixed in the stm32-duino project).
