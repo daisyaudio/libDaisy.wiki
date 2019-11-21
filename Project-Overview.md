@@ -10,5 +10,5 @@ This wiki breaks down the terms used throughout the project to facilitate easy n
 
 **Field** - Field is a desktop synthesizer for the Daisy Seed. You can think of it as a breakout board which supplies standard IO within a desktop synth environment. Audio IO is line level and it's powered from 9V. 
 
-**Pod** - Pod is a breakout board for the Daisy Seed. It connects the pin headers on the Seed to connectors such as 3.5mm audio jacks, micro SD card socket, potentiometers, encoder, etc. It is USB powered. 
+**Pod** - Pod is a breakout board for the Daisy Seed. It connects the pin headers on the Seed to connectors such as 3.5mm audio jacks, micro SD card socket, potentiometers, encoder, etc. It is powered over USB. 
 
