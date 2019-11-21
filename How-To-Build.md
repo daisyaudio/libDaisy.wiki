@@ -9,7 +9,7 @@ Dependencies
 To build any of the examples, navigate to their folder:
 
 ```
-cd examples/simpleverb
+cd examples/oscillator
 ```
 
 and use make to build.
