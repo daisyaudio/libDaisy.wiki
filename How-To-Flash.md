@@ -4,7 +4,11 @@ If you are flashing very frequently, JTAG is the convenient option. While if you
 
 ### Programming Over USB
 
-#### Dependencies
+#### Hardware Dependencies
+
+- Micro USB cable.
+
+#### Software Dependencies
 
 - [dfu-util](http://dfu-util.sourceforge.net/index.html) - Device Firmware Upgrade Utilities. Install via a package manager, or follow links to binaries for Windows, etc.
 
