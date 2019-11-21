@@ -14,11 +14,13 @@ Dependencies
 
 - Enter DFU mode by holding both the RESET, and BOOT buttons on the Daisy Seed (Make sure the Daisy is powered during this process). 
 
-- Now, let go of <em>just</em> the RESET button. This will cause the chip to reset into the system bootloader. The BOOT button can now be released as well.
+- Now, let go of <em>just</em> the RESET button. This will cause the chip to reset into the system bootloader. 
 
-Now you can run `make program-dfu` from any example folder. You will see a short Download Progress bar appear in your terminal.
+- Release the BOOT button.
 
-Once it says "File downloaded successfully" press the reset button to reboot the device, and your new firmware should be running on the Daisy. 
+- Now you can run `make program-dfu` from any example folder. You will see a short Download Progress bar appear in your terminal.
+
+- Once it says "File downloaded successfully" press the reset button to reboot the device, and your new firmware should be running on the Daisy. 
 
 For the time being there are a few oddities with this method:
 - "Error sending dfu abort request" will always output, even the flash was successful. You can disregard this. 
