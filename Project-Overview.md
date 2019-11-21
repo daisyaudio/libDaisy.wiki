@@ -8,7 +8,7 @@ This wiki breaks down the terms used throughout the project to facilitate easy n
 
 **Field** - Field is a desktop synthesizer for the Daisy Seed. You can think of it as a breakout board which supplies standard IO within a desktop synth environment. Audio IO is line level and it's powered from 9V.
 
-**Petal** - Petal is a guitar pedal for the Daisy Seed. You can think of it as a breakout board which supplies standard IO within a guitar pedal environment. Audio IO is instrument or line level and it's powered from 9V. 
+**Petal** - Petal is a guitar pedal for the Daisy Seed. You can think of it as a breakout board which supplies standard IO within a guitar pedal environment. Audio IO can be instrument or line level and it's powered from 9V. 
 
 **Patch** - Patch is a Eurorack module for the Daisy Seed. You can think of it as a breakout board which supplies standard IO within the Eurorack modular environment. Audio IO is modular level and it's powered from +/-12V.  
 
