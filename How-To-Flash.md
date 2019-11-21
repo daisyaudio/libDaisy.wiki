@@ -43,7 +43,7 @@ If you are flashing very frequently, JTAG is the most convenient option. If you 
 
 #### Software Dependencies
 
-- [openocd](http://openocd.org/) - "Open On-Chip Debugger" for connecting to, programming, and debugging embedded hardware via JTAG, and other protocols. You can install via your favorite package manager, or follow links from the site for Windows.
+- [openocd](http://openocd.org/) - "Open On-Chip Debugger" for connecting to, programming, and debugging embedded hardware via JTAG, and other protocols. You can install via your favorite package manager, or follow links for Windows.
 
 #### Instructions
 
