@@ -8,7 +8,6 @@ Dependencies
 
 - [dfu-util](http://dfu-util.sourceforge.net/index.html) - Device Firmware Upgrade Utilities. Install via a package manager, or follow links to binaries for Windows, etc.
 - [7-zip -- Archiver](https://www.7-zip.org/) you may need this to extract files from archives.
-
 - [Zadig](https://zadig.akeo.ie/) (optional) This will allow you to easily edit the driver used for the Daisy Seed without having to dive through your Operating System's device manager. 
 
 To enter DFU mode, hold both the RESET, and BOOT buttons on the daisy seed (Make sure the Daisy is powered during this process). 
