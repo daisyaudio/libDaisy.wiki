@@ -15,9 +15,8 @@ cd examples/simpleverb
 and use make to build.
 
 ```
-# build
 make
-
+```
 
 **Mac OSX**
 
