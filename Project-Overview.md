@@ -14,4 +14,4 @@ This wiki breaks down the terms used throughout the project to facilitate easy n
 
 libDaisy - Code library for hardware peripherals, and drivers such as codec communication, ADC reads, USB implementation, etc. MIT license. 
 
-daisySP - DSP code library for use on the Daisy product family and elsewhere. MIT license. 
+DaisySP - DSP code library for use on the Daisy product family and elsewhere. MIT license. 
