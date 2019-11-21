@@ -37,6 +37,6 @@ If you are flashing very frequently, JTAG is the convenient option. While if you
 
 #### Instructions
 
-- If you have an [ST-Link](https://www.mouser.com/ProductDetail/STMicroelectronics/ST-LINK-V2?qs=sGAEpiMZZMu3sxpa5v1qrqPIYHPyeOmOUBuCAg6HF1c%3D), and a 2x20->2x10mini adapter. You can connect it with the redstripe facing up toward the white strip on the 2x10 male connector on the top of the Daisy Seed.
+- If you have an [ST-Link](https://www.mouser.com/ProductDetail/STMicroelectronics/ST-LINK-V2?qs=sGAEpiMZZMu3sxpa5v1qrqPIYHPyeOmOUBuCAg6HF1c%3D), and a [2x10mini adapter](https://www.mouser.com/ProductDetail/Olimex-Ltd/ARM-JTAG-20-10?qs=%2Fha2pyFaduimZ3uNdhcul1TKdFseYHCwn8utVVzKdZk85XwbGkysHA%3D%3D). You can connect it with the redstripe facing up toward the white strip on the 2x10 male connector on the top of the Daisy Seed.
 
 - Running `make program` from any of the examples will attempt to program the chip's flash via JTAG through openocd.
