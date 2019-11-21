@@ -7,7 +7,7 @@ If you are flashing very frequently, JTAG is the convenient option. While if you
 Dependencies
 
 - [dfu-util](http://dfu-util.sourceforge.net/index.html) - Device Firmware Upgrade Utilities. Install via a package manager, or follow links to binaries for Windows, etc.
-- [7-zip -- Archiver](https://www.7-zip.org/) you may need this to extract files from archives for the above tools.
+- [7-zip -- Archiver](https://www.7-zip.org/) you may need this to extract files from archives.
 
 Before doing this the first time, you may also want to have the program [Zadig](https://zadig.akeo.ie/) installed. This will allow you to easily edit the driver used for the Daisy Seed without having to dive through your Operating System's device manager. 
 
