@@ -2,7 +2,7 @@ You can upload firmware to the Daisy Seed over USB with a micro USB cable, or ov
 
 If you are flashing very frequently, JTAG is the convenient option. While if you are just flashing new firmware periodically, USB should suffice. 
 
-### USB
+### Programming Over USB
 
 #### Dependencies
 
@@ -29,7 +29,7 @@ If you are flashing very frequently, JTAG is the convenient option. While if you
 - "Error sending dfu abort request" will always output, even if the flash was successful. You can disregard this. 
 - The second press of reset should not be necessary, and we're working on adding some code that generates a proper reset over USB since dfu-util seems to do it improperly (I believe this has been fixed in the stm32-duino project).
 
-### JTAG // ST-Link
+### Programming Over JTAG / ST-Link
 
 #### Dependencies
 
@@ -37,6 +37,6 @@ If you are flashing very frequently, JTAG is the convenient option. While if you
 
 #### Instructions
 
-- If you have an [ST-Link] (https://www.mouser.com/ProductDetail/STMicroelectronics/ST-LINK-V2?qs=sGAEpiMZZMu3sxpa5v1qrqPIYHPyeOmOUBuCAg6HF1c%3D), and a 2x20->2x10mini adapter. You can connect it with the redstripe facing up toward the white strip on the 2x10 male connector on the top of the Daisy Seed.
+- If you have an [ST-Link](https://www.mouser.com/ProductDetail/STMicroelectronics/ST-LINK-V2?qs=sGAEpiMZZMu3sxpa5v1qrqPIYHPyeOmOUBuCAg6HF1c%3D), and a 2x20->2x10mini adapter. You can connect it with the redstripe facing up toward the white strip on the 2x10 male connector on the top of the Daisy Seed.
 
 - Running `make program` from any of the examples will attempt to program the chip's flash via JTAG through openocd.
