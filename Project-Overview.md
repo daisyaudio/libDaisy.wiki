@@ -12,6 +12,6 @@ This wiki breaks down the terms used throughout the project to facilitate easy n
 
 **Patch** - Patch is a Eurorack module for the Daisy Seed. You can think of it as a breakout board which supplies standard IO within the Eurorack modular environment. Audio IO is modular level and it's powered from +/-12V.  
 
-**libDaisy** - Code library for hardware peripherals, and drivers such as codec communication, ADC reads, USB implementation, etc. MIT license. 
+**libDaisy** - Code library for hardware peripherals and drivers such as codec communication, ADC reads, USB implementation, etc. MIT license. 
 
 **DaisySP** - DSP code library for use on the Daisy product family and elsewhere. MIT license. 
