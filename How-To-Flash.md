@@ -35,12 +35,14 @@ If you are flashing very frequently, JTAG is the convenient option. While if you
 
 ### Programming Over JTAG / ST-Link
 
-#### Dependencies
+#### Hardware Dependencies
+
+- [ST-Link](https://www.mouser.com/ProductDetail/STMicroelectronics/ST-LINK-V2?qs=sGAEpiMZZMu3sxpa5v1qrqPIYHPyeOmOUBuCAg6HF1c%3D), or comparable programmer and a [2x10 mini adapter](https://www.mouser.com/ProductDetail/Olimex-Ltd/ARM-JTAG-20-10?qs=%2Fha2pyFaduimZ3uNdhcul1TKdFseYHCwn8utVVzKdZk85XwbGkysHA%3D%3D). If you're using the ST-Link, connect the IDC cable with the redstripe facing up toward the white stripe on the 2x10 male connector on the top of the Daisy Seed.
+
+#### Software Dependencies
 
 - [openocd](http://openocd.org/) - "Open On-Chip Debugger" for connecting to, programming, and debugging embedded hardware via JTAG, and other protocols. You can install via your favorite package manager, or follow links from the site for Windows.
 
 #### Instructions
 
-- If you have an [ST-Link](https://www.mouser.com/ProductDetail/STMicroelectronics/ST-LINK-V2?qs=sGAEpiMZZMu3sxpa5v1qrqPIYHPyeOmOUBuCAg6HF1c%3D), and a [2x10 mini adapter](https://www.mouser.com/ProductDetail/Olimex-Ltd/ARM-JTAG-20-10?qs=%2Fha2pyFaduimZ3uNdhcul1TKdFseYHCwn8utVVzKdZk85XwbGkysHA%3D%3D). You can connect it with the redstripe facing up toward the white strip on the 2x10 male connector on the top of the Daisy Seed.
-
-- Running `make program` from any of the examples will attempt to program the chip's flash via JTAG through openocd.
+- Run `make program` from any of the examples folders and it will program the Daisy via JTAG through openocd.
