@@ -31,10 +31,12 @@ If you are flashing very frequently, JTAG is the convenient option. While if you
 
 ### JTAG // ST-Link
 
-Dependencies
+#### Dependencies
 
 - [openocd](http://openocd.org/) - "Open On-Chip Debugger" for connecting to, programming, and debugging embedded hardware via JTAG, and other protocols. You can install via your favorite package manager, or follow links from the site for Windows.
 
-If you have an ST-Link, and a 2x20->2x10mini adapter (Links will be added soon). You can connect it with the redstripe facing up toward the white strip on the 2x10 male connector on the top of the daisy seed.
+#### Instructions
 
-Running `make program` from any of the examples will attempt to program the chip's flash via JTAG through openocd.
+- If you have an [ST-Link] (https://www.mouser.com/ProductDetail/STMicroelectronics/ST-LINK-V2?qs=sGAEpiMZZMu3sxpa5v1qrqPIYHPyeOmOUBuCAg6HF1c%3D), and a 2x20->2x10mini adapter. You can connect it with the redstripe facing up toward the white strip on the 2x10 male connector on the top of the Daisy Seed.
+
+- Running `make program` from any of the examples will attempt to program the chip's flash via JTAG through openocd.
