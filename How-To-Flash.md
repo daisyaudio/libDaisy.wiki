@@ -8,7 +8,7 @@ If you are flashing very frequently, JTAG is the most convenient option. If you 
 
 #### Hardware Dependencies
 
-- Micro USB cable.
+- Micro USB cable
 
 #### Software Dependencies
 
