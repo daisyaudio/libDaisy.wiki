@@ -26,7 +26,7 @@ If you are flashing very frequently, JTAG is the convenient option. While if you
 
 #### Errata
 
-- "Error sending dfu abort request" will always output, even the flash was successful. You can disregard this. 
+- "Error sending dfu abort request" will always output, even if the flash was successful. You can disregard this. 
 - The second press of reset should not be necessary, and we're working on adding some code that generates a proper reset over USB since dfu-util seems to do it improperly (I believe this has been fixed in the stm32-duino project).
 
 ### JTAG // ST-Link
