@@ -10,7 +10,7 @@ This wiki breaks down the terms used throughout the project to facilitate easy n
 
 **Petal** - Petal is a guitar pedal for the Daisy Seed. You can think of it as a breakout board which supplies standard IO within a guitar pedal environment. Audio IO is instrument level and it's powered from 9V. 
 
-**Patch** - Patch is a Eurorack module for the Daisy Seed. You can think of it as a breakout board which supplies standard IO within the Eurorack environment. Audio IO is modular level and it's powered from +/-12V.  
+**Patch** - Patch is a Eurorack module for the Daisy Seed. You can think of it as a breakout board which supplies standard IO within the Eurorack modular synth environment. Audio IO is modular level and it's powered from +/-12V.  
 
 **libDaisy** - Code library for hardware peripherals, and drivers such as codec communication, ADC reads, USB implementation, etc. MIT license. 
 
