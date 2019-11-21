@@ -12,6 +12,8 @@ Dependencies
 
 - [Zadig](https://zadig.akeo.ie/) (optional) This will allow you to easily edit the driver used for the Daisy Seed without having to dive through your Operating System's device manager. 
 
+Instructions
+
 - Enter DFU mode by holding both the RESET, and BOOT buttons on the Daisy Seed (Make sure the Daisy is powered during this process). 
 
 - Now, let go of <em>just</em> the RESET button. This will cause the chip to reset into the system bootloader. 
