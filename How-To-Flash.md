@@ -47,4 +47,4 @@ If you are flashing very frequently, JTAG is the most convenient option. If you 
 
 ### Instructions
 
-- Run `make program` from any of the example's folders and it will program the Daisy via JTAG through openocd.
+- Run `make program` from any of the examples' folders and it will program the Daisy via JTAG through openocd.
