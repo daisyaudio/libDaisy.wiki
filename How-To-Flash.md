@@ -6,11 +6,11 @@ If you are flashing very frequently, JTAG is the most convenient option. If you 
 
 ## Programming Over USB
 
-### Hardware Dependencies
+### Hardware Requirements
 
 - Micro USB cable
 
-### Software Dependencies
+### Software Requirements
 
 - [dfu-util](http://dfu-util.sourceforge.net/index.html) - Device Firmware Upgrade Utilities. Install via a package manager, or follow links to binaries for Windows, etc.
 
@@ -37,11 +37,11 @@ If you are flashing very frequently, JTAG is the most convenient option. If you 
 
 ## Programming Over JTAG / ST-Link
 
-### Hardware Dependencies
+### Hardware Requirements
 
 - [ST-Link](https://www.mouser.com/ProductDetail/STMicroelectronics/ST-LINK-V2?qs=sGAEpiMZZMu3sxpa5v1qrqPIYHPyeOmOUBuCAg6HF1c%3D), or comparable programmer and a [2x10 mini adapter](https://www.mouser.com/ProductDetail/Olimex-Ltd/ARM-JTAG-20-10?qs=%2Fha2pyFaduimZ3uNdhcul1TKdFseYHCwn8utVVzKdZk85XwbGkysHA%3D%3D). If you're using the ST-Link, connect the IDC cable with the redstripe facing up toward the white stripe on the 2x10 male connector on the top of the Daisy Seed.
 
-### Software Dependencies
+### Software Requirements
 
 - [openocd](http://openocd.org/) - "Open On-Chip Debugger" for connecting to, programming, and debugging embedded hardware via JTAG, and other protocols. You can install via your favorite package manager, or follow links for Windows.
 
