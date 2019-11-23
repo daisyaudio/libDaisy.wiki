@@ -1,4 +1,67 @@
-DaisySP and libDaisy can be built on Linux, Mac, or Windows.
+Platform specific build instructions for libDaisy/DaisySP on Linux, Mac, or Windows.
+
+# Platforms
+-(Linux)[##linux]
+-(Mac)[##mac]
+-(Windows)[##windows]
+
+## Linux
+
+### 1. Get the Source
+Clone the (Daisy repository)[https://github.com/electro-smith/libdaisy] from Github using a terminal application, Github GUI client, or by downloading a .zip file from Github.com. 
+
+#### Terminal
+If you are using a terminal, make sure that git is installed, navigate to the directory where you want the repository to be downloaded, and type/paste the following into your command prompt:
+
+```
+git clone https://github.com/electro-smith/libdaisy
+```
+
+#### Github GUI Client
+There are many Github GUI clients. Here is a list of some of the most common. See instructions for cloning a repository in your specific application. 
+
+- (GitKraken)[https://www.gitkraken.com/]
+
+- (Git Cola)[https://git-cola.github.io/]
+
+- (SmartGit)[https://www.tecmint.com/best-gui-git-clients-git-repository-viewers-for-linux/]
+
+#### Download Repository as .ZIP File
+
+In the code tab of the libDaisy repository, you will see a green button in the top right corner labeled "clone or download".
+Click on the button and the "Download ZIP" option will appear. 
+
+INSERT SCREENSHOT HERE
+
+### 2. Install the Dependencies
+
+#### Make
+On most Linux systems, make is installed by default. However if it is not already on your machine, here are instructions for installing on Debian/Ubuntu.
+In a terminal application type/paste the following into your command prompt.
+
+```
+sudo apt-get install build-essential
+```
+
+#### Toolchain
+Download and install the (GNU Embedded Toolchain for Arm.)[https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads]
+
+### 3. Build the Project
+In the root directory of the there is a script that will build libDaisy, DaisySP, and all examples. 
+First, navigate to the repository in a terminal application(this is an example path. Yours may be different:
+```
+cd ~/Desktop/libdaisy
+```
+
+Now, run the following:
+```
+./rebuild all
+```
+
+## Mac
+
+## Windows
+
 
 ## Requirements (All platforms) 
 
