@@ -1,3 +1,5 @@
+DaisySP and libDaisy can be built on Linux, Mac, or Windows.
+
 ## Requirements (All platforms) 
 
 - make - Follow [these instructions](http://gnuwin32.sourceforge.net/packages/make.htm) for installing on Windows. Otherwise you'll either already have it, or can get it through a package manager.
