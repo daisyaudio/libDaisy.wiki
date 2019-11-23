@@ -1,4 +1,3 @@
-- Make
 - make - Follow [these instructions](http://gnuwin32.sourceforge.net/packages/make.htm) for installing on Windows. Otherwise you'll either already have it, or can get it through a package manager.
 
 - ARM Toolchain
