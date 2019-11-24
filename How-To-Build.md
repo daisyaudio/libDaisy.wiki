@@ -1,18 +1,18 @@
 Platform specific build instructions for libDaisy/DaisySP on Linux, Mac, and Windows.
 
 # Platforms
-- [Linux](##linux)
+- [Linux](#linux)
 
-- [Mac](##mac)
+- [Mac](#mac)
 
-- [Windows](##windows)
+- [Windows](#windows)
 
 # Linux
 
 ## 1. Get the Source
 Clone the [Daisy repository](https://github.com/electro-smith/libdaisy) from Github using a terminal application, Github GUI client, or by downloading a .zip file from Github.com. 
 
-### Cloning With a Terminal Application
+### Option 1: Cloning With a Terminal Application
 If you are using a terminal, make sure that git is installed, navigate to the directory where you want the repository to be downloaded, and paste the following into your command prompt:
 
 ```
@@ -21,7 +21,7 @@ git clone https://github.com/electro-smith/libdaisy
 
 If you do not already have git installed, see [these instructions.](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
-### Cloning With a Github GUI Client
+### Option 2: Cloning With a Github GUI Client
 There are many available Github GUI clients for Linux. Here are some of the most commonly used. See instructions for cloning a repository in your specific application. 
 
 - [GitKraken](https://www.gitkraken.com/)
@@ -30,7 +30,7 @@ There are many available Github GUI clients for Linux. Here are some of the most
 
 - [SmartGit](https://www.tecmint.com/best-gui-git-clients-git-repository-viewers-for-linux/)
 
-### Downloading the Repository as .ZIP File
+### Option 3: Downloading the Repository as .ZIP File
 
 In the code tab of the libDaisy repository, you will see a green button in the top right corner labeled "clone or download".
 Click on the button and the "Download ZIP" option will appear. 
@@ -89,7 +89,7 @@ If your build was not successful, here are the most common reasons why:
 ## 1. Get the Source
 Clone the [Daisy repository](https://github.com/electro-smith/libdaisy) from Github using the Terminal application, a Github GUI client, or by downloading a .zip file from Github.com. 
 
-### Cloning With Terminal
+### Option 1: Cloning With Terminal
 If you are using Terminal, make sure that git is installed, navigate to the directory where you want the repository to be downloaded, and paste the following into your command prompt:
 
 ```
@@ -99,7 +99,7 @@ git clone https://github.com/electro-smith/libdaisy
 If you do not already have git installed, see [these instructions.](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 
-### Cloning With a Github GUI Client
+### Option 2: Cloning With a Github GUI Client
 There are many available Github GUI clients for Mac. Here are some of the most commonly used. See instructions for cloning a repository in your specific application. 
 
 - [Fork](https://git-fork.com/)
@@ -108,7 +108,7 @@ There are many available Github GUI clients for Mac. Here are some of the most c
 
 - [Sourcetree](https://www.sourcetreeapp.com/)
 
-### Downloading the Repository as .ZIP File
+### Option 3: Downloading the Repository as .ZIP File
 
 In the code tab of the libDaisy repository, you will see a green button in the top right corner labeled "clone or download".
 Click on the button and the "Download ZIP" option will appear. 
@@ -167,7 +167,7 @@ If your build was not successful, here are the most common reasons why:
 ## 1. Get the Source
 Clone the [Daisy repository](https://github.com/electro-smith/libdaisy) from Github using a terminal application, a Github GUI client, or by downloading a .zip file from Github.com. 
 
-### Cloning With a Terminal Application
+### Option 1: Cloning With a Terminal Application
 If you are using a terminal, make sure that git is installed, navigate to the directory where you want the repository to be downloaded, and paste the following into your command prompt:
 
 ```
@@ -179,7 +179,7 @@ If you do not already have git installed, see [these instructions.](https://git-
 If you do not already have a terminal application installed, [Git Bash](https://gitforwindows.org/) is a good option.
 
 
-### Cloning With a Github GUI Client
+### Option 2: Cloning With a Github GUI Client
 There are many available Github GUI clients for Windows. Here are some of the most commonly used. See instructions for cloning a repository in your specific application. 
 
 - [Github Desktop](https://desktop.github.com/)
@@ -188,7 +188,7 @@ There are many available Github GUI clients for Windows. Here are some of the mo
 
 - [Sourcetree](https://www.sourcetreeapp.com/)
 
-### Downloading the Repository as .ZIP File
+### Option 3: Downloading the Repository as .ZIP File
 
 In the code tab of the libDaisy repository, you will see a green button in the top right corner labeled "clone or download".
 Click on the button and the "Download ZIP" option will appear. 
