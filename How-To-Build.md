@@ -141,7 +141,7 @@ cd ~/Desktop/libdaisy
 Now, run the following:
 
 ```
-./rebuild all
+./rebuild_all.sh
 ```
 
 That's it! 
@@ -219,7 +219,7 @@ cd ~/Desktop/libdaisy
 Now, run the following:
 
 ```
-./rebuild all
+./rebuild_all.sh
 ```
 
 That's it! 
