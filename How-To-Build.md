@@ -35,7 +35,7 @@ There are many available Github GUI clients for Linux. Here are some of the most
 In the code tab of the libDaisy repository, you will see a green button in the top right corner labeled "clone or download".
 Click on the button and the "Download ZIP" option will appear. 
 
-![](download_repo_screenshot.png)
+![](https://github.com/andrewikenberry/es_libdaisy/resources/download_repo_screenshot.png)
 
 ## 2. Install the Dependencies
 
