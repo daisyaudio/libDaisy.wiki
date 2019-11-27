@@ -33,7 +33,7 @@ There are many available Github GUI clients for Linux. Here are some of the most
 ### Option 3: Downloading the Repository as .ZIP File
 
 In the code tab of the libDaisy repository, you will see a green button in the top right corner labeled "clone or download".
-Click on the button and the "Download ZIP" option will appear. 
+Click on the button and the "Download ZIP" option will appear:
 
 ![](https://github.com/andrewikenberry/ES_libdaisy/blob/master/resources/download_repo_screenshot.PNG)
 
@@ -111,9 +111,9 @@ There are many available Github GUI clients for Mac. Here are some of the most c
 ### Option 3: Downloading the Repository as .ZIP File
 
 In the code tab of the libDaisy repository, you will see a green button in the top right corner labeled "clone or download".
-Click on the button and the "Download ZIP" option will appear. 
+Click on the button and the "Download ZIP" option will appear:
 
-INSERT SCREENSHOT HERE
+![](https://github.com/andrewikenberry/ES_libdaisy/blob/master/resources/download_repo_screenshot.PNG)
 
 ## 2. Install the Dependencies
 
@@ -191,9 +191,9 @@ There are many available Github GUI clients for Windows. Here are some of the mo
 ### Option 3: Downloading the Repository as .ZIP File
 
 In the code tab of the libDaisy repository, you will see a green button in the top right corner labeled "clone or download".
-Click on the button and the "Download ZIP" option will appear. 
+Click on the button and the "Download ZIP" option will appear:
 
-INSERT SCREENSHOT HERE
+![](https://github.com/andrewikenberry/ES_libdaisy/blob/master/resources/download_repo_screenshot.PNG)
 
 ## 2. Install the Dependencies
 
