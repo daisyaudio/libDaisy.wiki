@@ -194,3 +194,16 @@ state = modulename::STATE_FOO;
 ```
 
 This is still in discussion.
+
+Giving enums named types is also a point of discussion, all though when moving between types it may not be very user friendly to have to:
+```C++
+// somewhere in init
+uint8_t val = 0;
+
+// somewhere being called periodically
+if (button1.rising_edge())
+{
+    val = (val + 1) % OSC_WAVEFORM_LAST;
+    osc.set_waveform(static_cast<osc_waveform>(val));
+}
+```
