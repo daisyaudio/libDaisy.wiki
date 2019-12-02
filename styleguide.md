@@ -7,7 +7,7 @@
 ### DaisySP module
 
 Header:
-```C
+```C++
 // # Markdown Title
 // Description
 //
@@ -55,7 +55,7 @@ class modulename
 ```
 
 Implementation:
-```C
+```C++
 #include <system_include.h>
 #include "modulename.h"
 
@@ -94,7 +94,7 @@ all function/variable names use underscores as a separator
 
 We use allman style braces for both libraries.
 
-```C
+```C++
 // So functions look like:
 void do_something()
 {
@@ -112,4 +112,85 @@ this permits easier copy/paste when creating new modules, but also makes visual 
 
 When used with if statements this also makes it very easy to comment out different logic statements, or even remove them for testing without having to worry about moving braces around.
 
+### setters using const references
 
+```C++
+inline void set_param(const float &param) { param_ = param; }
+```
+
+as a general convention, setters should pass values by reference, and to ensure that the implementation cannot change the value coming in, they should be passed in with the const qualifier. As a result any attempt to unintentionally change the input value will cause an error during compilation.
+
+### trailing underscores for private member variables
+
+to prevent name clashes with function arguments and/or names, trailing underscores will be used for private member variables.
+
+ex.
+
+```C++
+private:
+float foo_;
+```
+
+### inline markdown comments
+
+Header files are parsed with a simple python script to generate reference documentation.
+
+The parser checks for un-indented comments, and will generate markdown for any such lines.
+
+There needs to be a blank comment line in between lines that require a line break in the output. Otherwise, consecutive lines will be treated as a single line in the markdown file.
+
+ex.
+
+```C++
+// # Here's a new section
+// With some text
+// 
+// This will be on a newline,
+// but this will be added to the previous.
+// 
+// Put the following around code you wish to export into the documentation:
+// ~~~~
+    void some_function();
+// ~~~~
+```
+
+### circular dependency avoidance
+
+We use both `#pragma once` and header guards to prevent circular includes, and similar issues that can arise without such a mechanism.
+
+These should be used in all header files added to the libraries.
+
+Naming convention for the header guards should be:
+`DSY_MODULENAME_H` where `MODULENAME` is the file/class name.
+
+### enum definitions
+
+**This may still change**
+
+for now, we're putting enums outside the class with a `MODULENAME` prefix so that enums can be directly accessed without having to use the C++ syntax namespaces for them.
+
+Enums are also currently not given type names to prevent issues when casting from standard types.
+
+trailing commas are used at the end of every line of an enum definition including the last.
+
+`MODULENAME_ENUM_LAST` is always used to have a valid "number of values" that can be used when dealing with the enum.
+
+ex.
+```C++
+enum 
+{
+    MODULENAME_STATE_FOO,
+    MODULENAME_STATE_BAR,
+    MODULENAME_STATE_LAST,
+};
+```
+
+This can be accessed simply by `state = MODULENAME_STATE_FOO;`
+
+alternatively we may change this so that it doesn't use a text-based namespace prefix, and move it within the class so that access would then be:
+
+```C++ 
+state = modulename::STATE_FOO;
+```
+
+This is still in discussion.
