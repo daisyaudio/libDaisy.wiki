@@ -1,5 +1,20 @@
 # Style Guide
 
+- [overview](#Overview)
+- [example](#Example-files)
+    - [daisysp module](#daisysp module)
+- [general notes](#general-notes)
+    - [underscore separators](#underscore-separators)
+    - [tab size](#tab-size)
+    - [allman braces](#allman-braces)
+    - [setters using const reference](#setters-using-const-reference)
+    - [trailing underscores for private member variables](#trailing-underscores-for-private-member-variables)
+    - [inline markdown comments](#inline-markdown-comments)
+    - [circular dependency avoidance](#circular-dependency-avoidance)
+    - [enum definitions\*](#enum definitions)
+
+\* still being discussed, not strictly followed yet.
+
 ## Overview
 
 ## Example files
