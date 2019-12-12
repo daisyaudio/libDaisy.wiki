@@ -90,6 +90,8 @@ void modulename::set_complex_param(const float &complex_param)
 
 all function/variable names use underscores as a separator
 
+### Tab = 4 spaces
+
 ### allman braces
 
 We use allman style braces for both libraries.
