@@ -35,30 +35,31 @@ Header:
 namespace daisysp
 {
 
-enum
+enum state
 {
     MODULENAME_STATE_A,
     MODULENAME_STATE_B,
     MODULENAME_LAST,
 };
 
-class modulename
+class ModuleName
 {
     public:
-    modulename () {}
-    ~modulename () {}
+    ModuleName () {}
+    ~ModuleName () {}
 
-    void init();
+    void Init();
 
-    float process(const float &in);
+    float Process(const float &in);
 
-    inline void set_param(const float &param) { param_ = param; }
+    inline void SetParam(const float &param) { param_ = param; }
 
-    void set_complex_param(const float &complex_param);
+    void SetComplexParam(const float &complex_param);
 
     private:
 
     float param_;
+    float foo_bar_;
     float a_, b_;
 
 };
@@ -76,7 +77,7 @@ Implementation:
 
 using namespace daisysp;
 
-void modulename::init()
+void ModuleName::Init()
 {
     // Set private members to defaults
     param_ = 0.0f;
@@ -85,13 +86,13 @@ void modulename::init()
     // Do stuff
 }
 
-float modulename::process(const float &in)
+float ModuleName::Process(const float &in)
 {
     // Do something and return the output.
     return (in * param_) + a_ - b_;
 }
 
-void modulename::set_complex_param(const float &complex_param)
+void ModuleName::SetComplexParam(const float &complex_param)
 {
     a_ = complex_param;
     b_ = 1.0f - complex_param;
@@ -99,11 +100,88 @@ void modulename::set_complex_param(const float &complex_param)
 
 ```
 
-## general notes
+# general notes
 
-### underscore separators
+## Naming
 
-all function/variable names use underscores as a separator
+### Type Names
+
+Type names should begin with a capital letter, and have a capital letter at the start of each word.
+
+Also acceptable to use all lower case with underscores.
+
+### Function Names
+
+Function names should begin with a capital letter, and have a capital letter at the start of each word.
+
+Also acceptable to use all lower case with underscores.
+
+### Variable Names
+
+all variable names use underscores as a separator, and contain only lower case numbers.
+
+to prevent name clashes with function arguments and/or names, trailing underscores will be used for private member variables.
+
+ex.
+
+```C++
+private:
+float foo_;
+```
+
+### Constant Names
+
+
+### trailing underscores for private member variables
+
+
+
+### enums
+
+**This may still change**
+
+for now, we're putting enums outside the class with a `MODULENAME` prefix so that enums can be directly accessed without having to use the C++ syntax namespaces for them.
+
+Enums are also currently not given type names to prevent issues when casting from standard types.
+
+trailing commas are used at the end of every line of an enum definition including the last.
+
+`MODULENAME_ENUM_LAST` is always used to have a valid "number of values" that can be used when dealing with the enum.
+
+ex.
+```C++
+enum 
+{
+    MODULENAME_STATE_FOO,
+    MODULENAME_STATE_BAR,
+    MODULENAME_STATE_LAST,
+};
+```
+
+This can be accessed simply by `state = MODULENAME_STATE_FOO;`
+
+alternatively we may change this so that it doesn't use a text-based namespace prefix, and move it within the class so that access would then be:
+
+```C++ 
+state = ModuleName::STATE_FOO;
+```
+
+This is still in discussion.
+
+Giving enums named types is also a point of discussion, all though when moving between types it may not be very user friendly to have to:
+```C++
+// somewhere in init
+uint8_t val = 0;
+
+// somewhere being called periodically
+if (button1.rising_edge())
+{
+    val = (val + 1) % OSC_WAVEFORM_LAST;
+    osc.set_waveform(static_cast<osc_waveform>(val));
+}
+```
+
+## Misc
 
 ### Tab Size
 
@@ -139,16 +217,6 @@ inline void set_param(const float &param) { param_ = param; }
 
 as a general convention, setters should pass values by reference, and to ensure that the implementation cannot change the value coming in, they should be passed in with the const qualifier. As a result any attempt to unintentionally change the input value will cause an error during compilation.
 
-### trailing underscores for private member variables
-
-to prevent name clashes with function arguments and/or names, trailing underscores will be used for private member variables.
-
-ex.
-
-```C++
-private:
-float foo_;
-```
 
 ### inline markdown comments
 
@@ -182,47 +250,3 @@ These should be used in all header files added to the libraries.
 Naming convention for the header guards should be:
 `DSY_MODULENAME_H` where `MODULENAME` is the file/class name.
 
-### enum definitions
-
-**This may still change**
-
-for now, we're putting enums outside the class with a `MODULENAME` prefix so that enums can be directly accessed without having to use the C++ syntax namespaces for them.
-
-Enums are also currently not given type names to prevent issues when casting from standard types.
-
-trailing commas are used at the end of every line of an enum definition including the last.
-
-`MODULENAME_ENUM_LAST` is always used to have a valid "number of values" that can be used when dealing with the enum.
-
-ex.
-```C++
-enum 
-{
-    MODULENAME_STATE_FOO,
-    MODULENAME_STATE_BAR,
-    MODULENAME_STATE_LAST,
-};
-```
-
-This can be accessed simply by `state = MODULENAME_STATE_FOO;`
-
-alternatively we may change this so that it doesn't use a text-based namespace prefix, and move it within the class so that access would then be:
-
-```C++ 
-state = modulename::STATE_FOO;
-```
-
-This is still in discussion.
-
-Giving enums named types is also a point of discussion, all though when moving between types it may not be very user friendly to have to:
-```C++
-// somewhere in init
-uint8_t val = 0;
-
-// somewhere being called periodically
-if (button1.rising_edge())
-{
-    val = (val + 1) % OSC_WAVEFORM_LAST;
-    osc.set_waveform(static_cast<osc_waveform>(val));
-}
-```
