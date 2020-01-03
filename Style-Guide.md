@@ -118,7 +118,7 @@ Also acceptable to use all lower case with underscores.
 
 ### Variable Names
 
-all variable names use underscores as a separator, and contain only lower case numbers.
+all variable names use underscores as a separator, and contain only lower case letters.
 
 to prevent name clashes with function arguments and/or names, trailing underscores will be used for private member variables.
 
