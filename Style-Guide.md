@@ -8,6 +8,7 @@
     - [tab size](#tab-size)
     - [allman braces](#allman-braces)
     - [setters using const reference](#setters-using-const-reference)
+    - [constant names](#constant-names)
     - [trailing underscores for private member variables](#trailing-underscores-for-private-member-variables)
     - [inline markdown comments](#inline-markdown-comments)
     - [circular dependency avoidance](#circular-dependency-avoidance)
@@ -133,7 +134,7 @@ float foo_;
 
 consts, whether class members or not, should be prefixed with, 'k' and use capital letters at the beginning of each word.
 
-For example, 'float kConstantName = 1.542` 
+For example, `float kConstantName = 1.542` 
 
 ### trailing underscores for private member variables
 
