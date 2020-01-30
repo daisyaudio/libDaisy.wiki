@@ -131,6 +131,9 @@ float foo_;
 
 ### Constant Names
 
+consts, whether class members or not, should be prefixed with, 'k' and use capital letters at the beginning of each word.
+
+For example, 'float kConstantName = 1.542` 
 
 ### trailing underscores for private member variables
 
