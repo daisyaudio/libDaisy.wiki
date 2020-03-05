@@ -7,7 +7,7 @@
     - [underscore separators](#underscore-separators)
     - [tab size](#tab-size)
     - [allman braces](#allman-braces)
-    - [using const reference arguments](#using-const-references-for-arguments)
+    - [using const reference arguments\*](#using-const-references-for-arguments)
     - [constant names](#constant-names)
     - [trailing underscores for private member variables](#trailing-underscores-for-private-member-variables)
     - [inline markdown comments](#inline-markdown-comments)
