@@ -13,6 +13,7 @@
     - [inline markdown comments](#inline-markdown-comments)
     - [circular dependency avoidance](#circular-dependency-avoidance)
     - [enum definitions\*](#enum-definitions)
+- [Misc.](#misc)
 
 \* still being discussed, not strictly followed yet.
 
@@ -107,19 +108,17 @@ void ModuleName::SetComplexParam(const float &complex_param)
 
 ### Type Names
 
-Type names should begin with a capital letter, and have a capital letter at the start of each word.
-
-Also acceptable to use all lower case with underscores.
+Type names should begin with a capital letter, and have a capital letter at the start of each word. Compound words (i.e. Id, Callback, etc.) should only have a single capital letter.
 
 ### Function Names
 
-Function names should begin with a capital letter, and have a capital letter at the start of each word.
-
-Also acceptable to use all lower case with underscores.
+Function names should begin with a capital letter, and have a capital letter at the start of each word. Compound words (i.e. Id, Callback, etc.) should only have a single capital letter.
 
 ### Variable Names
 
 all variable names use underscores as a separator, and contain only lower case letters.
+
+#### trailing underscores for private member variables
 
 to prevent name clashes with function arguments and/or names, trailing underscores will be used for private member variables.
 
@@ -135,8 +134,6 @@ float foo_;
 consts, whether class members or not, should be prefixed with, 'k' and use capital letters at the beginning of each word.
 
 For example, `float kConstantName = 1.542` 
-
-### trailing underscores for private member variables
 
 
 
@@ -213,10 +210,10 @@ this permits easier copy/paste when creating new modules, but also makes visual 
 
 When used with if statements this also makes it very easy to comment out different logic statements, or even remove them for testing without having to worry about moving braces around.
 
-### setters using const references
+### using const references for arguments
 
 ```C++
-inline void set_param(const float &param) { param_ = param; }
+inline float Process(const float &in) { return DoSomething(in * 0.5f); }
 ```
 
 as a general convention, setters should pass values by reference, and to ensure that the implementation cannot change the value coming in, they should be passed in with the const qualifier. As a result any attempt to unintentionally change the input value will cause an error during compilation.
@@ -226,7 +223,7 @@ as a general convention, setters should pass values by reference, and to ensure 
 
 Header files are parsed with a simple python script to generate reference documentation.
 
-The parser checks for un-indented comments, and will generate markdown for any such lines.
+The parser checks for comments, and will generate markdown for any such lines.
 
 There needs to be a blank comment line in between lines that require a line break in the output. Otherwise, consecutive lines will be treated as a single line in the markdown file.
 
