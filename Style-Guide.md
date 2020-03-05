@@ -216,7 +216,7 @@ When used with if statements this also makes it very easy to comment out differe
 inline float Process(const float &in) { return DoSomething(in * 0.5f); }
 ```
 
-as a general convention, setters should pass values by reference, and to ensure that the implementation cannot change the value coming in, they should be passed in with the const qualifier. As a result any attempt to unintentionally change the input value will cause an error during compilation.
+**as a general convention, setters should pass values by reference, and to ensure that the implementation cannot change the value coming in, they should be passed in with the const qualifier. As a result any attempt to unintentionally change the input value will cause an error during compilation.**
 
 
 ### inline markdown comments
