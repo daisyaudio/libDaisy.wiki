@@ -7,7 +7,7 @@
     - [underscore separators](#underscore-separators)
     - [tab size](#tab-size)
     - [allman braces](#allman-braces)
-    - [setters using const reference](#setters-using-const-reference)
+    - [using const reference arguments](#using-const-references-for-arguments)
     - [constant names](#constant-names)
     - [trailing underscores for private member variables](#trailing-underscores-for-private-member-variables)
     - [inline markdown comments](#inline-markdown-comments)
@@ -216,7 +216,15 @@ When used with if statements this also makes it very easy to comment out differe
 inline float Process(const float &in) { return DoSomething(in * 0.5f); }
 ```
 
-**as a general convention, setters should pass values by reference, and to ensure that the implementation cannot change the value coming in, they should be passed in with the const qualifier. As a result any attempt to unintentionally change the input value will cause an error during compilation.**
+When an argument can be expected to come from a stored value (variable, etc.) a const reference should be used.
+
+When it makes sense, pass values by reference, and to ensure that the implementation cannot change the value coming in, they should be passed in with the const qualifier. As a result any attempt to unintentionally change the input value will cause an error during compilation.
+
+Previously we had this rule primarily for setters, but on simple parameters its common to enter a value directly (with no memory address), which is not possible when passing by reference.
+
+Process() functions that operate on an input are a good example of when to use this.
+
+**This is a new rule, and there are several modules that don't follow it exactly right now.**
 
 
 ### inline markdown comments
