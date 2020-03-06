@@ -120,16 +120,19 @@ Click on the button and the "Download ZIP" option will appear:
 ## 2. Install the Dependencies
 
 ### Make
-If you have Xcode installed, there is a chance that Make already exists on your system. You can test this by opening Terminal and typing `make`.
-If it is not installed already, you can download the command line tools package(which includes Make), or use Homebrew to install it.
-Follow the links below for your choice of installation. 
 
-Option 1 - [Command Line Tools](http://osxdaily.com/2014/02/12/install-command-line-tools-mac-os-x/)
+Homebrew is the recommended way to get started doing development on MacOS
 
-Option 2 - [Homebrew](https://brew.sh/)
+Follow the instructions to install Homebrew on your Mac:
+[Homebrew](https://brew.sh/)
 
 ### Toolchain
-Download and install the [GNU Embedded Toolchain for Arm.](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
+
+You will need to have the arm embedded toolchain:
+
+```bash
+brew install make armmbed/formulae/arm-none-eabi-gcc
+```
 
 ## 3. Build the Project
 In the root directory there is a script that will build libDaisy, DaisySP, and all examples. 
@@ -140,11 +143,43 @@ To run this script, navigate to the Daisy repository in Terminal (This is an exa
 cd ~/Desktop/libdaisy
 ```
 
-Now, run the following:
-
-```
+If you're on a pre-catalina (10.15) version of MacOS You can now rebuild all.
+```bash
 ./rebuild_all.sh
 ```
+
+For MacOS Catalina  and later you will need to temporarily disable security checks on the ARM toolchain, once you have run the full toolchain you can re-enable the security checks.
+```bash 
+sudo spctl --master-disable
+./rebuild_all.sh
+sudo spctl —master-enable
+```
+
+The current release of OpenOCD 0.10 is missing the stm32h7x hardware profile
+
+To use openocd you will need to build latest from a github mirror. 
+
+See https://docs.espressif.com/projects/esp-idf/en/latest/api-guides/jtag-debugging/building-openocd-macos.html
+
+Once you have built the openocd tool from master you can run ```make install```. Assuming you are running homebrew and have permissions to /usr/local
+
+To test your OpenOCD install from the root of the libdaisy source tree:
+
+    cd core
+    make openocd
+
+You should see something like the following
+
+    Info : auto-selecting first available session transport "hla_swd". To override use 'transport select <transport>'.
+    Info : The selected transport took over low-level target control. The results might differ compared to plain JTAG/SWD
+    Info : Listening on port 6666 for tcl connections
+    Info : Listening on port 4444 for telnet connections
+    Info : clock speed 1800 kHz
+    Info : STLINK V2J29S7 (API v2) VID:PID 0483:3748
+    Info : Target voltage: 3.154331
+    Info : stm32h7x.cpu: hardware has 8 breakpoints, 4 watchpoints
+    Info : Listening on port 3333 for gdb connections
+
 
 That's it! 
 You should now have a fully functioning Daisy build environment. 
@@ -152,17 +187,21 @@ You should now have a fully functioning Daisy build environment.
 To build a specific example, navigate to the example's folder:
 
 ```
-cd ~/desktop/libdaisy/example_projects/patch_vco/
+cd ~/desktop/libdaisy/hardware_platforms/patch/examples/patch_vco
 ```
 
-And then type the following:
+You can now build and program your daisy!
 
 ```
-make
+make && make program
 ```
 
 ## Troubleshooting
 If your build was not successful, here are the most common reasons why:
+
+   - You are running MacOS Catalina and permissions are blocking the toolchain from running
+   - You have the wrong version of openocd
+   - You are running an example from the wrong hardware platform
 
 # Windows
 
