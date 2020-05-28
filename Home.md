@@ -1,1 +1,3 @@
-Welcome to the ES_libdaisy wiki!
+More information available at the Daisy Wiki!
+
+https://github.com/electro-smith/DaisyWiki/wiki
